@@ -2,3 +2,5 @@
 nvim.log
 __pycache__/
 *.pyc
+
+/videos/
