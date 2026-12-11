@@ -4,3 +4,11 @@ __pycache__/
 *.pyc
 
 /videos/
+
+/part1/pytorch-image-models/
+/.venv/
+/.venv-backup/
+
+.ipynb_checkpoints/
+
+*.deb

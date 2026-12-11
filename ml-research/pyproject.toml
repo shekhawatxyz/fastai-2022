@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-research"
+dynamic = ["version"]
+description = "A Python package"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "Parakram", email = "94182022+shekhawatxyz@users.noreply.github.com"}]
+classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["fastship"]
+
+[project.urls]
+Homepage = "https://github.com/shekhawatxyz/ml-research"
+Documentation = "https://shekhawatxyz.github.io/ml-research/"
+Repository = "https://github.com/shekhawatxyz/ml-research"
+Issues = "https://github.com/shekhawatxyz/ml-research/issues"
+
+[project.entry-points.fastship]
+ml_research = "ml_research._modidx:d"
+
+[tool.fastship]
+lib-path = "ml_research"
+to-meta = ["export"]
+
+[tool.setuptools.dynamic]
+version = { attr = "ml_research.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["ml_research"]
