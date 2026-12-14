@@ -12,3 +12,5 @@ __pycache__/
 .ipynb_checkpoints/
 
 *.deb
+
+.virtual_documents/
