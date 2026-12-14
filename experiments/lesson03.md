@@ -48,3 +48,9 @@ The original workbook contains 177 missing ages and 2 missing embarkation values
 Majority-class validation accuracy: 61.45%. The lower-MSE two-ReLU model was refit on all 891 rows (MSE 0.132458) and generated all 418 predictions for Kaggle-format test data. There is no test accuracy without the hidden labels.
 
 Both the workbook-input and CSV-input workflows were tested. The CSVs used for validation came from [Hands-On ML's Titanic dataset mirror](https://github.com/ageron/handson-ml2/tree/master/datasets/titanic). The workbook and CSV differ in five infant-age values due to roundoff (maximum difference 0.0033 years); both produced identical 418-row submissions in the tested run. The original workbook is not modified, and no Kaggle submission was made.
+
+### Native Google Sheets verification
+
+Converted the course workbook into a native Google Sheet, preserving its 4 tabs and three data tables. Replaced the converted MAX structured references with direct cell ranges (E4:E715 and F4:F715) and made the nnet first linear output and mmult loss refer to their own tab, not another tab's copy of the data.
+
+Tested the live model by zeroing the linear and mmult weights: both objectives recalculated to 0.40449438, as expected from the survival labels. Restored the original weights and the live Google Sheets objectives returned to 0.1442271493 (linear) and 0.1431520964 (two ReLUs). Compared all 712 rows of linear, nnet and mmult outputs and all 891 source records against the original workbook; all values agreed within floating-point tolerance 1e-9. Use the linear AA7 or mmult AA1 objective and the weight ranges listed above. The original Drive workbook was not modified. No third-party Google Sheets Solver add-on was installed or tested; the local SciPy optimisation and live Sheets recalculation were verified separately. The browser visual check timed out; cell formulas, values and formatting metadata were checked through the Sheets API.
