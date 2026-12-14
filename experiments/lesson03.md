@@ -1,0 +1,50 @@
+# Lesson 3 — Neural net foundations
+
+- [My main notebook](lesson03-nn.ipynb): the original Colab rough notebook, cleaned up, through manual quadratic fitting and MSE. Continue the lecture here.
+- [Tested Titanic reference](lesson03-titanic.ipynb): separate worked example of the spreadsheet mathematics. Do the spreadsheet yourself first if you want to avoid spoilers.
+
+## Run locally
+
+The code needs no GPU, fastai or fastbook installation for these exercises. In your existing environment, install the missing packages only. For a fresh CPU environment (Python 3.12 tested), for example:
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r experiments/lesson03-requirements.txt
+python -m ipykernel install --user --name fastai-lesson03 --display-name "fast.ai Lesson 3"
+```
+
+Select the kernel in JupyterLab, open the notebooks, and use Restart Kernel and Run All. In the Titanic notebook, either supply the original course workbook (`titanic.xlsx`) or Kaggle's `train.csv`, plus `test.csv` if you want a submission. Put the files alongside the notebook or set the corresponding paths in the first cell. Data files and generated submission are deliberately not committed.
+
+For the spreadsheet portion of the lesson, use the [course workbook](https://github.com/fastai/course22) if you have it, or rebuild the calculation using the [Kaggle dataset](https://www.kaggle.com/competitions/titanic/data). The original workbook's linear model minimises `AA7` over `R4:AA4` on the linear tab. The matrix version minimises `AA1` over `S4:T13` on the mmult tab. Use a nonlinear Solver and allow negative weights. Google Sheets may need its Excel structured references translated to standard A1 references after conversion; the Google Sheets add-on itself was not tested.
+
+## Verification (14 December 2026)
+
+All code cells in both notebooks were executed in a local IPython session, using actual PyTorch CPU; both quadratic widget functions were also called at non-default parameter values. The hosted environment could not start a separate Jupyter kernel due to socket restrictions, so this tests the cell code and widget callbacks, not browser-side slider rendering. No GitHub Actions were used.
+
+Python 3.12.16; PyTorch 2.9.1+cpu; NumPy 2.3.5; matplotlib 3.10.8; ipywidgets 8.1.9; pandas 2.2.3; openpyxl 3.1.5; SciPy 1.17.0; scikit-learn 1.8.0.
+
+### Original workbook: 712 complete cases
+
+All cached feature values, linear predictions, two hidden linear outputs, MMULT predictions, both ReLU outputs and the applicable squared losses matched independently calculated results within numerical tolerance.
+
+| Model | Cached Excel MSE | SciPy Solver MSE (seed 42) |
+|---|---:|---:|
+| Linear | 0.14422715 | 0.144227 |
+| Sum of two ReLUs | 0.14315210 | 0.143915 |
+
+The optimizer converged for both; the neural objective is nonconvex, so the finite solution from a different initialisation is not expected to match the saved Excel weights or loss exactly.
+
+### Full dataset: 891 labelled rows
+
+The original workbook contains 177 missing ages and 2 missing embarkation values. The full-data exercise uses a stratified 712/179 split and fits preprocessing on training rows only.
+
+| Model (3,000 full-batch gradient descent updates) | Training MSE | Validation MSE | Validation accuracy |
+|---|---:|---:|---:|
+| Linear | 0.139287 | 0.151630 | 81.56% |
+| Sum of two ReLUs | 0.130539 | 0.142802 | 80.45% |
+
+Majority-class validation accuracy: 61.45%. The lower-MSE two-ReLU model was refit on all 891 rows (MSE 0.132458) and generated all 418 predictions for Kaggle-format test data. There is no test accuracy without the hidden labels.
+
+Both the workbook-input and CSV-input workflows were tested. The CSVs used for validation came from [Hands-On ML's Titanic dataset mirror](https://github.com/ageron/handson-ml2/tree/master/datasets/titanic). The workbook and CSV differ in five infant-age values due to roundoff (maximum difference 0.0033 years); both produced identical 418-row submissions in the tested run. The original workbook is not modified, and no Kaggle submission was made.
