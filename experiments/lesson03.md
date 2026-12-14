@@ -3,6 +3,8 @@
 - [My main notebook](lesson03-nn.ipynb): the original Colab rough notebook, cleaned up, through manual quadratic fitting and MSE. Continue the lecture here.
 - [Tested Titanic reference](lesson03-titanic.ipynb): separate worked example of the spreadsheet mathematics. Do the spreadsheet yourself first if you want to avoid spoilers.
 
+- [Titanic Google Sheet](https://docs.google.com/spreadsheets/d/16-i2BBQXSs5vFa8hp1-AzV1Q3JjF0LtMpluV9bn6aN4/edit): verified native spreadsheet from the lecture. Make a copy to work from scratch.
+
 ## Run locally
 
 The code needs no GPU, fastai or fastbook installation for these exercises. In your existing environment, install the missing packages only. For a fresh CPU environment (Python 3.12 tested), for example:
