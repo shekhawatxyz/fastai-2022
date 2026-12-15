@@ -1,6 +1,6 @@
 # Lesson 3 — Neural net foundations
 
-- [My main notebook](lesson03-nn.ipynb): the original Colab rough notebook, cleaned up, through manual quadratic fitting and MSE. Continue the lecture here.
+- [My main notebook](lesson03-nn.ipynb): the original Colab rough notebook, cleaned up, with manual quadratic fitting, MSE and the lecture's gradient descent example. The 2022 video uses the second noisy draw after seed 42; the current upstream notebook uses MAE and different initial parameters. Continue the lecture here.
 - [Tested Titanic reference](lesson03-titanic.ipynb): separate worked example of the spreadsheet mathematics. Do the spreadsheet yourself first if you want to avoid spoilers.
 
 - [Titanic Google Sheet](https://docs.google.com/spreadsheets/d/16-i2BBQXSs5vFa8hp1-AzV1Q3JjF0LtMpluV9bn6aN4/edit): verified native spreadsheet from the lecture. Make a copy to work from scratch.
@@ -56,3 +56,7 @@ Both the workbook-input and CSV-input workflows were tested. The CSVs used for v
 Converted the course workbook into a native Google Sheet, preserving its 4 tabs and three data tables. Replaced the converted MAX structured references with direct cell ranges (E4:E715 and F4:F715) and made the nnet first linear output and mmult loss refer to their own tab, not another tab's copy of the data.
 
 Tested the live model by zeroing the linear and mmult weights: both objectives recalculated to 0.40449438, as expected from the survival labels. Restored the original weights and the live Google Sheets objectives returned to 0.1442271493 (linear) and 0.1431520964 (two ReLUs). Compared all 712 rows of linear, nnet and mmult outputs and all 891 source records against the original workbook; all values agreed within floating-point tolerance 1e-9. Use the linear AA7 or mmult AA1 objective and the weight ranges listed above. The original Drive workbook was not modified. No third-party Google Sheets Solver add-on was installed or tested; the local SciPy optimisation and live Sheets recalculation were verified separately. The browser visual check timed out; cell formulas, values and formatting metadata were checked through the Sheets API.
+
+### Lecture-number comparison (15 December 2026)
+
+Independently calculated the two noisy draws and the MSE gradients using NumPy: the first draw gives MSE 5.8336; the second gives 11.4648, gradient approximately [-10.9887, -2.1225, -4.0015], and first updated loss 10.1144. The accumulating-gradient loop prints 10.11, 7.88, 5.53, 3.86, 3.42 before its five updates, matching the 2022 lecture example. The notebook includes assertions for these values and a separate loop that clears gradients. PyTorch was unavailable in this verification environment, so the new PyTorch cells were not executed here.
