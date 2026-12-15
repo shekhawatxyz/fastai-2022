@@ -1,0 +1,130 @@
+fast.ai Practical Deep Learning for Coders
+2022 Part 1 and 2022–23 Part 2
+
+Use the fast.ai transcript source for questions about the lectures. Cite the lesson number and timestamp. When helpful, link to the relevant video moment by appending &t=<seconds>s to its YouTube URL. Captions can contain transcription errors. Check the linked notebook or video when wording, equations, or code matter. Distinguish course-era APIs from current APIs.
+
+My working GitHub repository for both parts
+https://github.com/shekhawatxyz/fastai-2022
+
+Official course https://course.fast.ai/
+Part 2 overview https://course.fast.ai/Lessons/part2.html
+Part 1 upstream notebooks https://github.com/fastai/course22
+Part 2 upstream notebooks https://github.com/fastai/course22p2
+Course book https://course.fast.ai/Resources/book.html
+Course book notebooks https://github.com/fastai/fastbook
+Course forums https://forums.fast.ai/
+Google Drive transcript folder https://drive.google.com/drive/folders/1z5F7_WHebacLb3u9dDawmn7Bv_n5ziH8
+
+Lecture index
+
+Part 1 / Lesson 01 - Getting started
+Course page https://course.fast.ai/Lessons/lesson1.html
+Video https://www.youtube.com/watch?v=8SF_h3xF3cE
+
+Part 1 / Lesson 02 - Deployment
+Course page https://course.fast.ai/Lessons/lesson2.html
+Video https://www.youtube.com/watch?v=F4tvM4Vb3A0
+
+Part 1 / Lesson 03 - Neural net foundations
+Course page https://course.fast.ai/Lessons/lesson3.html
+Video https://www.youtube.com/watch?v=hBBOjCiFcuo
+
+Part 1 / Lesson 04 - Natural Language (NLP)
+Course page https://course.fast.ai/Lessons/lesson4.html
+Video https://www.youtube.com/watch?v=toUgBQv1BT8
+
+Part 1 / Lesson 05 - From-scratch model
+Course page https://course.fast.ai/Lessons/lesson5.html
+Video https://www.youtube.com/watch?v=_rXzeWq4C6w
+
+Part 1 / Lesson 06 - Random forests
+Course page https://course.fast.ai/Lessons/lesson6.html
+Video https://www.youtube.com/watch?v=AdhG64NF76E
+
+Part 1 / Lesson 07 - Collaborative filtering
+Course page https://course.fast.ai/Lessons/lesson7.html
+Video https://www.youtube.com/watch?v=p4ZZq0736Po
+
+Part 1 / Lesson 08 - Convolutions (CNNs)
+Course page https://course.fast.ai/Lessons/lesson8.html
+Video https://www.youtube.com/watch?v=htiNBPxcXgo
+
+Part 1 / Lesson 08A - Data Ethics (2020 bonus)
+Course page https://course.fast.ai/Lessons/lesson8a.html
+Video https://www.youtube.com/watch?v=krIVOb23EH8
+
+Part 2 / Lesson 09 - Stable Diffusion
+Course page https://course.fast.ai/Lessons/lesson9.html
+Video https://www.youtube.com/watch?v=_7rMfsA24Ls
+
+Part 2 / Lesson 09A - Stable Diffusion deep dive
+Course page https://course.fast.ai/Lessons/lesson9.html
+Video https://www.youtube.com/watch?v=0_BBRNYInx8
+
+Part 2 / Lesson 09B - The math of diffusion
+Course page https://course.fast.ai/Lessons/lesson9.html
+Video https://www.youtube.com/watch?v=mYpjmM7O-30
+
+Part 2 / Lesson 10 - Diving Deeper
+Course page https://course.fast.ai/Lessons/lesson10.html
+Video https://www.youtube.com/watch?v=6StU6UtZEbU
+
+Part 2 / Lesson 11 - Matrix multiplication
+Course page https://course.fast.ai/Lessons/lesson11.html
+Video https://www.youtube.com/watch?v=Tf-8F5q8Xww
+
+Part 2 / Lesson 12 - Mean shift clustering
+Course page https://course.fast.ai/Lessons/lesson12.html
+Video https://www.youtube.com/watch?v=_xIzPbCgutY
+
+Part 2 / Lesson 13 - Backpropagation & MLP
+Course page https://course.fast.ai/Lessons/lesson13.html
+Video https://www.youtube.com/watch?v=vGdB4eI4KBs
+
+Part 2 / Lesson 14 - Backpropagation
+Course page https://course.fast.ai/Lessons/lesson14.html
+Video https://www.youtube.com/watch?v=veqj0DsZSXU
+
+Part 2 / Lesson 15 - Autoencoders
+Course page https://course.fast.ai/Lessons/lesson15.html
+Video https://www.youtube.com/watch?v=0Hi2r4CaHvk
+
+Part 2 / Lesson 16 - The Learner framework
+Course page https://course.fast.ai/Lessons/lesson16.html
+Video https://www.youtube.com/watch?v=9YZaYjRKuEc
+
+Part 2 / Lesson 17 - Initialization and normalization
+Course page https://course.fast.ai/Lessons/lesson17.html
+Video https://www.youtube.com/watch?v=vGsc_NbU7xc
+
+Part 2 / Lesson 18 - Accelerated SGD & ResNets
+Course page https://course.fast.ai/Lessons/lesson18.html
+Video https://www.youtube.com/watch?v=nlVOG2Nzc3k
+
+Part 2 / Lesson 19 - DDPM and Dropout
+Course page https://course.fast.ai/Lessons/lesson19.html
+Video https://www.youtube.com/watch?v=ItyO8s48zdc
+
+Part 2 / Lesson 20 - Mixed Precision
+Course page https://course.fast.ai/Lessons/lesson20.html
+Video https://www.youtube.com/watch?v=PdNHkTLU2oQ
+
+Part 2 / Lesson 21 - DDIM
+Course page https://course.fast.ai/Lessons/lesson21.html
+Video https://www.youtube.com/watch?v=PXiD7ZjOKhA
+
+Part 2 / Lesson 22 - Karras et al. (2022)
+Course page https://course.fast.ai/Lessons/lesson22.html
+Video https://www.youtube.com/watch?v=6Bta1tXRUfM
+
+Part 2 / Lesson 23 - Super-resolution
+Course page https://course.fast.ai/Lessons/lesson23.html
+Video https://www.youtube.com/watch?v=z1In7QaG0fg
+
+Part 2 / Lesson 24 - Attention & transformers
+Course page https://course.fast.ai/Lessons/lesson24.html
+Video https://www.youtube.com/watch?v=DH5bp6zTPB4
+
+Part 2 / Lesson 25 - Latent diffusion
+Course page https://course.fast.ai/Lessons/lesson25.html
+Video https://www.youtube.com/watch?v=8AgZ9jcQ9v8
