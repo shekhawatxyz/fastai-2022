@@ -6,6 +6,8 @@ This index follows the official course from Lesson 5 through Lesson 25. Open the
 
 To rerun a notebook, open its Colab link and select the runtime type recorded below. Use a fresh runtime when verifying from the first cell. For CLI runs, `colab exec -s NAME -f PATH.ipynb` writes an adjacent `*_output.ipynb` file. `colab stop -s NAME` deletes the named runtime. [Official Colab CLI](https://github.com/googlecolab/google-colab-cli)
 
+[Audit log with failure evidence and fixes](AUDIT.md)
+
 ## Part 1
 
 ### 5 · From-scratch model
@@ -16,16 +18,16 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 - [Why you should use a framework](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/06-why-you-should-use-a-framework.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
 - [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
 - [Book chapter 4 · Under the Hood](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/04_mnist_basics.ipynb) · Pending Colab verification.
-- [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending Colab verification.
+- [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending. The original authenticated Kaggle download returned HTTP 403.
 
 ### 6 · Random forests
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson6.html)
 
 - [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
-- [Road to the Top, part 1](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/08-first-steps-road-to-the-top-part-1.ipynb) · Pending Colab verification.
+- [Road to the Top, part 1](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/08-first-steps-road-to-the-top-part-1.ipynb) · Pending. The first T4 run downloaded the official data and was interrupted during execution.
 - [Road to the Top, part 2](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/09-small-models-road-to-the-top-part-2.ipynb) · Pending Colab verification.
-- [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending Colab verification.
+- [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending. The original authenticated Kaggle download returned HTTP 403.
 
 ### 7 · Collaborative filtering
 
@@ -56,7 +58,7 @@ The Part 2 course repository matches all 44 notebook paths in the audited upstre
 
 ### 9A · Stable Diffusion Deep Dive
 
-- [stable_diffusion_deep_dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/lesson09/stable_diffusion_deep_dive.ipynb) · Pending Colab verification.
+- [stable_diffusion_deep_dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/lesson09/stable_diffusion_deep_dive.ipynb) · Pending retest. Initial T4 run hit HTTP 403 at the original image host.
 
 ### 9B · The Math of Diffusion
 
@@ -93,7 +95,7 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 
 - [03_backprop](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/03_backprop.ipynb) · Passed all 50 code cells on fresh CPU. Outputs saved.
 - [04_minibatch_training](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/04_minibatch_training.ipynb) · Passed all 117 code cells on fresh Colab CPU. Outputs saved.
-- [05_datasets](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/05_datasets.ipynb) · Pending Colab verification.
+- [05_datasets](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/05_datasets.ipynb) · Pending retest. Initial CPU run failed on the old Hugging Face dataset alias.
 - [06_foundations](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/06_foundations.ipynb) · Passed all 51 code cells on fresh Colab CPU. Outputs saved.
 
 ### 15 · Autoencoders
