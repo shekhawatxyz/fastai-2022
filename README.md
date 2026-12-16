@@ -4,6 +4,8 @@ My working repository for **Practical Deep Learning for Coders**, covering both 
 
 This repo is my source of truth for notebooks, exercises, experiments, notes, and any fixes needed to run the older course material on current environments.
 
+[Open the lesson index for Colab links and execution status](LESSONS.md).
+
 ## Structure
 
 ```text
