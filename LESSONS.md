@@ -101,14 +101,14 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson15.html)
 
 - [07_convolutions](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/07_convolutions.ipynb) · Passed all 59 code cells on fresh Colab CPU. Outputs saved.
-- [08_autoencoder](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/08_autoencoder.ipynb) · Pending Colab verification.
+- [08_autoencoder](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/08_autoencoder.ipynb) · Passed all 30 code cells on fresh Colab CPU. Outputs saved.
 
 ### 16 · The Learner framework
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson16.html)
 
-- [09_learner](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/09_learner.ipynb) · Pending Colab verification.
-- [10_activations](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/10_activations.ipynb) · Pending Colab verification.
+- [09_learner](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/09_learner.ipynb) · T4 training completed. The final nbdev export cell failed. Fresh retest pending.
+- [10_activations](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/10_activations.ipynb) · T4 training completed. The final nbdev export cell failed. Fresh retest pending.
 
 ### 17 · Initialization and normalization
 
@@ -134,7 +134,7 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson20.html)
 
-- [09_learner](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/09_learner.ipynb) · Pending Colab verification.
+- [09_learner](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/09_learner.ipynb) · T4 training completed. The final nbdev export cell failed. Fresh retest pending.
 - [16A_StyleTransfer](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/16A_StyleTransfer.ipynb) · Pending Colab verification.
 - [16B_NCA](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/16B_NCA.ipynb) · Pending Colab verification.
 - [17_DDPM_v2](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/17_DDPM_v2.ipynb) · Pending Colab verification.
