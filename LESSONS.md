@@ -12,9 +12,9 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson5.html)
 
-- [Linear model and neural net from scratch](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/05-linear-model-and-neural-net-from-scratch.ipynb) · Pending Colab verification.
-- [Why you should use a framework](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/06-why-you-should-use-a-framework.ipynb) · Pending Colab verification.
-- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Pending Colab verification.
+- [Linear model and neural net from scratch](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/05-linear-model-and-neural-net-from-scratch.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved. Validation accuracy was 82.58%.
+- [Why you should use a framework](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/06-why-you-should-use-a-framework.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
+- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
 - [Book chapter 4 · Under the Hood](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/04_mnist_basics.ipynb) · Pending Colab verification.
 - [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending Colab verification.
 
@@ -22,7 +22,7 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson6.html)
 
-- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Pending Colab verification.
+- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
 - [Road to the Top, part 1](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/08-first-steps-road-to-the-top-part-1.ipynb) · Pending Colab verification.
 - [Road to the Top, part 2](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/09-small-models-road-to-the-top-part-2.ipynb) · Pending Colab verification.
 - [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending Colab verification.
