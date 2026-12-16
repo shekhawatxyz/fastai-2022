@@ -35,7 +35,7 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 
 - [Road to the Top, part 3](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/10-scaling-up-road-to-the-top-part-3.ipynb) · Pending Colab verification.
 - [Road to the Top, part 4](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/11-multi-target-road-to-the-top-part-4.ipynb) · Pending Colab verification.
-- [Book chapter 8 · Collaborative Filtering](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/08_collab.ipynb) · Pending. CPU allocation returned HTTP 503 on the first attempt. Local execution completed.
+- [Book chapter 8 · Collaborative Filtering](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/08_collab.ipynb) · Pending. CPU allocation returned HTTP 503. The retry stopped at Google authorization. Local execution completed.
 - [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending. Colab CPU provisioning returned HTTP 503. Local execution completed. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
 
 ### 8 · Convolutions (CNNs)
