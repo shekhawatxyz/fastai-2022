@@ -169,7 +169,7 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson24.html)
 
 - [26_diffusion_unet](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/26_diffusion_unet.ipynb) · Pending Colab verification.
-- [27_attention](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/27_attention.ipynb) · Pending Colab verification.
+- [27_attention](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/27_attention.ipynb) · Passed all 36 code cells on fresh Colab CPU, including the Diffusers equivalence check. Outputs saved.
 - [28_diffusion-attn-cond](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/28_diffusion-attn-cond.ipynb) · Pending Colab verification.
 
 ### 25 · Latent diffusion
