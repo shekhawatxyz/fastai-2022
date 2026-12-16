@@ -4,6 +4,8 @@ This index follows the official course from Lesson 5 through Lesson 25. Open the
 
 **Passed** means the notebook completed on a fresh runtime through the official Colab CLI. **Pending** means there is no verified complete Colab run. Existing outputs may come from the upstream course. The Colab status describes the run for the version in this repository.
 
+To rerun a notebook, open its Colab link and select the runtime type recorded below. Use a fresh runtime when verifying from the first cell. For CLI runs, `colab exec -s NAME -f PATH.ipynb` writes an adjacent `*_output.ipynb` file. `colab stop -s NAME` deletes the named runtime. [Official Colab CLI](https://github.com/googlecolab/google-colab-cli)
+
 ## Part 1
 
 ### 5 · From-scratch model
@@ -32,14 +34,14 @@ This index follows the official course from Lesson 5 through Lesson 25. Open the
 - [Road to the Top, part 3](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/10-scaling-up-road-to-the-top-part-3.ipynb) · Pending Colab verification.
 - [Road to the Top, part 4](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/11-multi-target-road-to-the-top-part-4.ipynb) · Pending Colab verification.
 - [Book chapter 8 · Collaborative Filtering](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/08_collab.ipynb) · Pending Colab verification.
-- [Collaborative Filtering Deep Dive](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook) · Official Kaggle source. Pending Colab verification.
+- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending Colab verification. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
 
 ### 8 · Convolutions (CNNs)
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson8.html)
 
 - [Book chapter 13 · Convolutional Neural Networks](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/13_convolutions.ipynb) · Pending Colab verification.
-- [Collaborative Filtering Deep Dive](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook) · Official Kaggle source. Pending Colab verification.
+- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending Colab verification. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
 
 ## Part 2
 
@@ -98,7 +100,7 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson15.html)
 
-- [07_convolutions](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/07_convolutions.ipynb) · Pending Colab verification.
+- [07_convolutions](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/07_convolutions.ipynb) · Passed all 59 code cells on fresh Colab CPU. Outputs saved.
 - [08_autoencoder](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/08_autoencoder.ipynb) · Pending Colab verification.
 
 ### 16 · The Learner framework
