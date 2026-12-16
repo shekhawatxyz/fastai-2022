@@ -14,18 +14,18 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson5.html)
 
-- [Linear model and neural net from scratch](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/05-linear-model-and-neural-net-from-scratch.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved. Validation accuracy was 82.58%.
-- [Why you should use a framework](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/06-why-you-should-use-a-framework.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
-- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
-- [Book chapter 4 · Under the Hood](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/04_mnist_basics.ipynb) · Pending Colab verification.
+- [Linear model and neural net from scratch](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/05-linear-model-and-neural-net-from-scratch.ipynb) · Passed all 75 code cells on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved. Validation accuracy was 82.58%.
+- [Why you should use a framework](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/06-why-you-should-use-a-framework.ipynb) · Passed all 18 code cells on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
+- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed all 44 code cells on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
+- [Book chapter 4 · Under the Hood](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/04_mnist_basics.ipynb) · Pending. Colab CPU provisioning returned HTTP 503. Local execution completed.
 - [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending. The original authenticated Kaggle download returned HTTP 403.
 
 ### 6 · Random forests
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson6.html)
 
-- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
-- [Road to the Top, part 1](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/08-first-steps-road-to-the-top-part-1.ipynb) · Pending. The first T4 run downloaded the official data and was interrupted during execution.
+- [How random forests really work](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/07-how-random-forests-really-work.ipynb) · Passed all 44 code cells on a fresh Colab CPU with the official Titanic ZIP preloaded. Outputs saved.
+- [Road to the Top, part 1](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/08-first-steps-road-to-the-top-part-1.ipynb) · Pending. Downloaded the official data on T4. The audit was stopped during training at code cell 11 of 20.
 - [Road to the Top, part 2](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/09-small-models-road-to-the-top-part-2.ipynb) · Pending Colab verification.
 - [Book chapter 9 · Tabular Modeling](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/09_tabular.ipynb) · Pending. The original authenticated Kaggle download returned HTTP 403.
 
@@ -35,15 +35,15 @@ To rerun a notebook, open its Colab link and select the runtime type recorded be
 
 - [Road to the Top, part 3](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/10-scaling-up-road-to-the-top-part-3.ipynb) · Pending Colab verification.
 - [Road to the Top, part 4](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/11-multi-target-road-to-the-top-part-4.ipynb) · Pending Colab verification.
-- [Book chapter 8 · Collaborative Filtering](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/08_collab.ipynb) · Pending Colab verification.
-- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending Colab verification. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
+- [Book chapter 8 · Collaborative Filtering](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/08_collab.ipynb) · Pending. CPU allocation returned HTTP 503 on the first attempt. Local execution completed.
+- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending. Colab CPU provisioning returned HTTP 503. Local execution completed. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
 
 ### 8 · Convolutions (CNNs)
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson8.html)
 
 - [Book chapter 13 · Convolutional Neural Networks](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/fastbook/13_convolutions.ipynb) · Pending Colab verification.
-- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending Colab verification. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
+- [Collaborative Filtering Deep Dive](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part1/12-collaborative-filtering-deep-dive.ipynb) · Pending. Colab CPU provisioning returned HTTP 503. Local execution completed. [Official Kaggle source](https://www.kaggle.com/code/jhoward/collaborative-filtering-deep-dive/notebook)
 
 ## Part 2
 
@@ -190,10 +190,10 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 - [24_imgnet_tiny-wide](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/24_imgnet_tiny-wide.ipynb) · Pending Colab verification.
 - [24_imgnet_tiny-widish](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/24_imgnet_tiny-widish.ipynb) · Pending Colab verification.
 - [24a_imgnet_tiny-200](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/24a_imgnet_tiny-200.ipynb) · Pending Colab verification.
-- [_16_learnerdict](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_16_learnerdict.ipynb) · Pending Colab verification.
-- [_DDPM_profiler](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_DDPM_profiler.ipynb) · Pending Colab verification.
+- [_16_learnerdict](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_16_learnerdict.ipynb) · Pending. This upstream fragment expects learner and dataset state defined elsewhere.
+- [_DDPM_profiler](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_DDPM_profiler.ipynb) · Pending. The upstream sampling output records a CUDA out-of-memory error.
 - [_Diffusion_Model_Test](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_Diffusion_Model_Test.ipynb) · Pending Colab verification.
 - [_callbacks](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_callbacks.ipynb) · Pending Colab verification.
-- [_learner_cb_chain](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_learner_cb_chain.ipynb) · Pending Colab verification.
+- [_learner_cb_chain](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/_learner_cb_chain.ipynb) · Pending. The example uses historical callback APIs.
 - [consistency](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/consistency.ipynb) · Pending Colab verification.
 - [segmentation](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/segmentation.ipynb) · Pending Colab verification.
