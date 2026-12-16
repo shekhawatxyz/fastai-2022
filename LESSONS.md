@@ -77,7 +77,7 @@ The official resources list the bonus lecture, lesson notes and papers. [Officia
 
 [Official lecture and resources](https://course.fast.ai/Lessons/lesson12.html)
 
-- [02_meanshift](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/02_meanshift.ipynb) · Pending Colab verification.
+- [02_meanshift](https://colab.research.google.com/github/shekhawatxyz/fastai-2022/blob/master/part2/nbs/02_meanshift.ipynb) · Passed all 54 code cells on fresh Colab T4. Outputs saved.
 
 ### 13 · Backpropagation & MLP
 
